@@ -2,14 +2,14 @@
 
 from homeassistant.components.sensor import SensorDeviceClass
 from homeassistant.components.sensor import SensorStateClass
-from homeassistant.const import CONCENTRATION_MICROGRAMS_PER_CUBIC_METER
-from homeassistant.const import CONCENTRATION_PARTS_PER_MILLION
 from homeassistant.const import DEGREE
+from homeassistant.const import UnitOfDensity
 from homeassistant.const import UnitOfElectricPotential
 from homeassistant.const import UnitOfLength
 from homeassistant.const import PERCENTAGE
 from homeassistant.const import UnitOfPower
 from homeassistant.const import UnitOfPressure
+from homeassistant.const import UnitOfRatio
 from homeassistant.const import UnitOfSpeed
 from homeassistant.const import UnitOfTemperature
 from homeassistant.const import UnitOfTime
@@ -916,7 +916,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_CH1: (
         "PM2.5 1",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -925,7 +925,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_CH2: (
         "PM2.5 2",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -934,7 +934,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_CH3: (
         "PM2.5 3",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -943,7 +943,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_CH4: (
         "PM2.5 4",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -952,7 +952,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_AVG_24H_CH1: (
         "PM2.5 24h average 1",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -961,7 +961,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_AVG_24H_CH2: (
         "PM2.5 24h average 2",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -970,7 +970,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_AVG_24H_CH3: (
         "PM2.5 24h average 3",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -979,7 +979,7 @@ SENSOR_TYPES = {
     ),
     TYPE_PM25_AVG_24H_CH4: (
         "PM2.5 24h average 4",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -1060,7 +1060,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_PM25: (
         "WH45 PM2.5",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -1069,7 +1069,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_PM25_AVG_24H: (
         "WH45 PM2.5 24h average",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM25,
         "mdi:eye",
@@ -1078,7 +1078,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_PM10: (
         "WH45 PM10",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM10,
         "mdi:eye",
@@ -1087,7 +1087,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_PM10_AVG_24H: (
         "WH45 PM10 24h average",
-        CONCENTRATION_MICROGRAMS_PER_CUBIC_METER,
+        UnitOfDensity.MICROGRAMS_PER_CUBIC_METER,
         TYPE_SENSOR,
         SensorDeviceClass.PM10,
         "mdi:eye",
@@ -1114,7 +1114,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_CO2: (
         "WH45 CO2",
-        CONCENTRATION_PARTS_PER_MILLION,
+        UnitOfRatio.PARTS_PER_MILLION,
         TYPE_SENSOR,
         None,  # SensorDeviceClass.CARBON_DIOXIDE,
         "mdi:molecule-co2",
@@ -1123,7 +1123,7 @@ SENSOR_TYPES = {
     ),
     TYPE_CO2_CO2_AVG_24H: (
         "WH45 CO2 24h average",
-        CONCENTRATION_PARTS_PER_MILLION,
+        UnitOfRatio.PARTS_PER_MILLION,
         TYPE_SENSOR,
         None,  # SensorDeviceClass.CARBON_DIOXIDE,
         "mdi:molecule-co2",
